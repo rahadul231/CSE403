@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>231123038</title>
+</head>
+<body style="font-family:Arial, Helvetica, sans-serif; margin:40px; color:#000;">
+  <div style="border:2px solid #000; padding:20px 30px;">
+
+    <h2 style="font-size:1.4em; font-weight:bold;">1. Collapsed Border Table</h2>
+    <table style="border-collapse:collapse; width:36%; margin-top:10px;">
+      <tr>
+        <th style="border:3px solid#999; padding:8px 14px; text-align:center; background-color:#c0c0c0;">Name</th>
+        <th colspan="2" style="border:3px solid#999; padding:8px 14px; text-align:center; background-color:#c0c0c0;">Contact</th>
+      </tr>
+      <tr>
+        <td rowspan="2" style="border:3px solid#000000; padding:8px 14px; text-align:center;">John</td>
+        <td style="border:3px solid#000000; padding:8px 14px; text-align:center;">Email</td>
+        <td style="border:3px solid#000000; padding:8px 14px; text-align:center;">
+          <a href="mailto:john@example.com" style="color:#a23300; text-decoration:none;">john@example.com</a>
+        </td>
+      </tr>
+      <tr>
+        <td style="border:3px solid#000000; padding:8px 14px; text-align:center;">Website</td>
+        <td style="border:3px solid#000000; padding:8px 14px; text-align:center;">
+          <a href="https://example.com/" target="_blank" style="color:#a23300; text-decoration:none;">Visit Site</a>
+        </td>
+      </tr>
+      <tr>
+        <td style="border:3px solid#000000; padding:8px 14px; text-align:center;">Jane</td>
+        <td colspan="2" style="border-left:3px solid#000000; border-top:1px solid#000000; padding:8px 14px; text-align:center; background-color:#ffff00;">
+          <a href="https://www.google.com/" target="_blank" style="color:#a23300; font-weight:bold; text-decoration:none;">Google Profile</a>
+        </td>
+      </tr>
+    </table>
+    <br><br>
+
+    <h2 style="font-size:1.4em; font-weight:bold;">2. Separate Border Table</h2>
+    <table style="border-collapse:separate; border-spacing:6px; width:35%; margin-top:10px;">
+      <tr>
+        <th style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#c0c0c0;">Product</th>
+        <th style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#c0c0c0;">Details</th>
+        <th style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#c0c0c0;">Link</th>
+      </tr>
+      <tr>
+        <td rowspan="2" style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#e6f0ff ;">Laptop</td>
+        <td style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#e6f0ff ;">Price: $800</td>
+        <td rowspan="2" style="border-left:3px solid#5b8cdb; border-top:3px solid#5b8cdb; border-right:3px solid#5b8cdb; border-bottom:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#e6f0ff ;">
+          <a href="https://www.amazon.com/" target="_blank" style="color:#a23300; text-decoration:none;">Buy Now</a>
+        </td>
+      </tr>
+      <tr>
+        <td style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#e6f0ff ;">Brand: Dell</td>
+      </tr>
+      <tr>
+        <td colspan="2" style="border:3px solid#0b4196; padding:8px 14px; text-align:center; background-color:#ffff00; font-weight:bold;">Phone - $500</td>
+        <td style="border:3px solid#5b8cdb; padding:8px 14px; text-align:center; background-color:#e6f0ff ;"><a href="https://www.ebay.com/" target="_blank" style="color:#a23300; text-decoration:none;">View Product</a>
+        </td>
+      </tr>
+    </table>
+    <br><br>
+
+    <h2 style="font-size:1.4em; font-weight:bold;">3. Unordered List</h2>
+    <div style="border:3px solid#000; padding:30px 24px; width:22%; margin-top:10px;">
+      <ul style="list-style-type:square; padding-left:40px; margin:0; background-color:#f9f9f9;">
+        <li style="padding:6px 0; border:1px solid#ccc;">HTML</li>
+        <li style="padding:6px 0; border:1px solid#ccc;">CSS</li>
+        <li style="padding:6px 0; border:1px solid#ccc;">JavaScript</li>
+        <li style="padding:6px 0;"><a href="https://developer.mozilla.org/en-US/" target="_blank" style="color:#a23300; text-decoration:none;">Learn More</a>
+        </li>
+      </ul>
+    </div>
+    <br><br>
+
+    <h2 style="font-size:1.4em; font-weight:bold;">4. Ordered List</h2>
+    <div style="border:3px solid#000; padding:30px 24px; width:22%; margin-top:10px;">
+      <ol style="list-style-type: upper-roman; padding-left:40px; margin:0; background-color:#eef7ff ;">
+        <li style="padding:6px 0; border:1px solid#ccc;">Wake up</li>
+        <li style="padding:6px 0; border:1px solid#ccc;">Study HTML</li>
+        <li style="padding:6px 0; border:1px solid#ccc;">Practice Coding</li>
+        <li style="padding:6px 0; background-color:#e8f0fe;"><a href="https://www.w3schools.com/" target="_blank" style="color:#a23300; text-decoration:none;">Visit Tutorial</a>
+        </li>
+      </ol>
+    </div>
+
+  </div>
+</body>
+</html>
